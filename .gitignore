@@ -1,0 +1,9 @@
+/docapi/
+/docmanager/
+/docprocessor/
+/docworker/
+/.idea/docEnrichProj.iml
+/.idea/misc.xml
+/.idea/modules.xml
+/.idea/vcs.xml
+/.idea/workspace.xml
